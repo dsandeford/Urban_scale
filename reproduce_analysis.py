@@ -30,7 +30,7 @@ Outputs (in --out-dir, default ./output):
     Figure3_territory_intensity.(pdf|png)
     Figure4_urban_scaling.(pdf|png)
     Supplementary_Figure1_residuals.(pdf|png)
-    Figure_hinterland.(pdf|png)
+    Figure5_hinterland.(pdf|png)
 
 Conventions:
     - All regressions are log10-log10 OLS.
@@ -475,7 +475,7 @@ def make_figures(samples, out_dir):
     y, x, _ = samples["N_fN_v on N"]
     scatter_panel(ax, x, y, "log Population size of the largest settlement, $N$",
                   "log Hinterland population, $N_fN_v$", r"log\ N_fN_v", r"log\ N")
-    fig.tight_layout(); save(fig, out_dir, "Figure_hinterland")
+    fig.tight_layout(); save(fig, out_dir, "Figure5_hinterland")
 
 
 # =============================================================================
