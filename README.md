@@ -1,7 +1,7 @@
-Urbanization is one of the most consequential and best-documented processes in the archaeological and historical record, 
+Increasing urban scale is one of the most consequential and best-documented processes in the archaeological and historical record, 
 yet we lack a general quantitative theory to explain it in ancient societies. I address this gap by developing a model 
-of urbanization that integrates the comparative insights of archaeology and history with settlement scaling theory and 
-human macroecology. The model proposes that urbanization---measured as the population size of a polity's largest settlement 
+of urban growth that integrates the comparative insights of archaeology and history with settlement scaling theory and 
+human macroecology. The model proposes that urban scale---measured as the population size of a polity's largest settlement 
 relative to polity population---is promoted by the scale of political organization and the economic opportunities created 
 by a polity's largest settlement but constrained by agricultural productivity and the costs of transportation. I formalize 
 this model as a system of interrelated scaling relationships that measure these variables and their interactions in terms 
