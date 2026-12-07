@@ -11,4 +11,4 @@ population, a prediction that is confirmed in hundreds of ancient societies from
 
 
 
-To replicate the results of this study download all files and run reproduce_analysis.py.
+To replicate the results of this study download all files and run Supplementary Data 2.py.
